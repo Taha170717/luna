@@ -22,7 +22,6 @@ https://github.com/user-attachments/assets/c569eff1-20b8-475a-b810-de03e699fba8
   <img src="https://github.com/user-attachments/assets/d0ac2e2f-a442-47a5-afd6-efffd379b278" alt="Image-Based Search" width="250"/>
 </p>
 
-
 ---
 
 ## ✨ What’s New in Version 2?
