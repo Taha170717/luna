@@ -74,7 +74,7 @@ Whether it’s identifying a disease, learning treatment options, or understandi
 | **Python**              | Backend integration (early prototyping)      |
 | **WebRTC (Streamlit)**  | Prototype voice capture & audio processing   |
 
----
+--
 
 ## 🚀 Getting Started
 
